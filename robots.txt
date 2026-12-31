@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Replace YOUR-DOMAIN.com with the real domain before publishing
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://anureeteducation.github.io/sitemap.xml
